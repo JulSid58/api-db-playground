@@ -1,3 +1,24 @@
+# API & PostgreSQL QA Training Lab
+
+This is a learning fork of [RbBobby/api-db-playground](https://github.com/RbBobby/api-db-playground), created by my instructor for hands-on API and database testing. The application and existing framework are upstream course materials; this fork is my workspace for additional QA practice.
+
+## Learning focus
+
+- Verify REST API contracts and negative responses through Swagger and automated HTTP requests.
+- Reconcile orders, line items, totals and inventory against PostgreSQL using SQL.
+- Investigate transaction rollback, order cancellation, concurrency and stock boundaries.
+- Practise isolated test data, repeatable environments and reproducible defect reports.
+
+The lab includes FastAPI, Swagger, PostgreSQL, Docker Compose and a local demo shop. The course's existing scenarios and setup instructions are preserved below. I keep my independently developed projects in my [QA Engineering Portfolio](https://github.com/JulSid58/qa-automation-portfolio).
+
+## Run safely
+
+Use only your local training environment and synthetic records. The upstream application is designed for local practice and does not implement authentication. Do not expose it publicly or use it with real customer data.
+
+---
+
+## Original course documentation
+
 # Учебный полигон: Swagger → API → PostgreSQL
 
 Небольшой магазин для практики ручного и автоматического тестирования. Создавайте пользователей и заказы в Swagger, затем проверяйте записи, связи таблиц и остатки SQL-запросами.
